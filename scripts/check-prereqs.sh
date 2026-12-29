@@ -47,8 +47,7 @@ require_path "reeve/ledger-schemas/reeve.yaml"
 require_path "ledger/.ledger/registry/reeve_main.yaml"
 require_path "baton/baton.yaml"
 require_path "baton/configs/reeve-egress.yaml"
-require_path "exemplar-stack/docs/code-inventory.md"
-require_path "exemplar-stack/docs/infrastructure-handoff.md"
+require_path "exemplar-stack/README.md"
 
 # Cartographer should have at least attempted to make Reeve legible to
 # the broader stack. These drafts are inputs to declarative closeout, not
